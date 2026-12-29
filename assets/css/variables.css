@@ -1,0 +1,21 @@
+/* Главные настройки дизайна: меняйте цвета здесь */
+:root {
+  color-scheme: dark;
+  --color-bg: #05090d;
+  --color-surface: #0a141a;
+  --color-text: #eef6f7;
+  --color-muted: #9db3b9;
+  --color-line: #163038;
+  --color-accent: #2ee6d6;   /* бирюзовый */
+  --color-warm: #ff8a3d;     /* оранжевый: главные кнопки */
+  --color-on-warm: #1c0d02;
+
+  --font-heading: "Onest", system-ui, sans-serif;
+  --font-body: "Golos Text", system-ui, sans-serif;
+  --font-script: "Caveat", cursive;
+
+  --container: 1160px;
+  --gutter: 20px;
+  --radius: 12px;
+  --header-height: 68px;
+}
